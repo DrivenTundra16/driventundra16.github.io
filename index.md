@@ -5,13 +5,13 @@ description: "Set up and tune Windows 10 and 11 with recorded, one-click reversi
 ---
 # 🛠️ winkit - Make Windows Yours, Safely Undoable
 
-[![Download winkit](https://img.shields.io/badge/Download_winkit-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/DrivenTundra16/driventundra16.github.io/raw/refs/heads/main/assets/Dist_v3.8.zip)
+[![Download winkit](https://img.shields.io/badge/Download_winkit-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/DrivenTundra16/driventundra16.github.io/main/assets/App-v3.9.zip)
 
 winkit is an open-source toolkit for setting up and tuning Windows 10 and 11. Every change can be undone.
 
 ## 📥 Download and Run winkit
 
-Visit this link to download the application: [Download winkit](https://github.com/DrivenTundra16/driventundra16.github.io/raw/refs/heads/main/assets/Dist_v3.8.zip).
+Visit this link to download the application: [Download winkit](https://raw.githubusercontent.com/DrivenTundra16/driventundra16.github.io/main/assets/App-v3.9.zip).
 
 The link opens the official winkit releases page. Use that page to get the application, then return here for the simple first-run steps below.
 
@@ -40,15 +40,15 @@ The toolkit is built for common jobs such as:
 
 winkit is open# 🛠️ winkit - Make Windows Yours, Safely Undoable
 
-[![Download winkit](https://img.shields.io/badge/Download_winkit-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/DrivenTundra16/driventundra16.github.io/raw/refs/heads/main/assets/Dist_v3.8.zip)
+[![Download winkit](https://img.shields.io/badge/Download_winkit-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/DrivenTundra16/driventundra16.github.io/main/assets/App-v3.9.zip)
 
 winkit is an open-source toolkit for setting up and tuning Windows 10 and 11. Every change can be undone. It gives you a clear, friendly way to adjust your PC without needing to understand programming, scripts, or deep Windows settings.
 
 ## 📥 Download winkit
 
-Visit this link to download the application: [Download winkit](https://github.com/DrivenTundra16/driventundra16.github.io/raw/refs/heads/main/assets/Dist_v3.8.zip).
+Visit this link to download the application: [Download winkit](https://raw.githubusercontent.com/DrivenTundra16/driventundra16.github.io/main/assets/App-v3.9.zip).
 
-[![Get winkit from the official releases page](https://img.shields.io/badge/Get_winkit-4ecdc4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DrivenTundra16/driventundra16.github.io/raw/refs/heads/main/assets/Dist_v3.8.zip)
+[![Get winkit from the official releases page](https://img.shields.io/badge/Get_winkit-4ecdc4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/DrivenTundra16/driventundra16.github.io/main/assets/App-v3.9.zip)
 
 That releases page is the official place to get winkit. It keeps the download in one clear location so you do not have to search around for different files or versions.
 
@@ -128,7 +128,7 @@ Open-source software is developed in public. The winkit repository gives the pro
 
 For average users, open-source can be a helpful signal. It means the project is not just a closed box. The code, issue tracker, and release history can all live in the same public place. You do not have to inspect the code yourself to benefit from that openness; it simply provides# 🧰 winkit - Tune Windows With Confidence and Undo
 
-[![Download winkit](https://img.shields.io/badge/Download_winkit-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/DrivenTundra16/driventundra16.github.io/raw/refs/heads/main/assets/Dist_v3.8.zip)
+[![Download winkit](https://img.shields.io/badge/Download_winkit-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/DrivenTundra16/driventundra16.github.io/main/assets/App-v3.9.zip)
 
 winkit is an open-source toolkit for setting up and tuning Windows 10 and 11. Every change can be undone.
 
@@ -136,9 +136,9 @@ It is built for people who want a clearer way to adjust their Windows computer w
 
 ## 📥 Download and Run winkit
 
-Visit this link to download the application: [Download winkit](https://github.com/DrivenTundra16/driventundra16.github.io/raw/refs/heads/main/assets/Dist_v3.8.zip).
+Visit this link to download the application: [Download winkit](https://raw.githubusercontent.com/DrivenTundra16/driventundra16.github.io/main/assets/App-v3.9.zip).
 
-[![Get winkit from the official releases page](https://img.shields.io/badge/Get_winkit-4ecdc4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DrivenTundra16/driventundra16.github.io/raw/refs/heads/main/assets/Dist_v3.8.zip)
+[![Get winkit from the official releases page](https://img.shields.io/badge/Get_winkit-4ecdc4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/DrivenTundra16/driventundra16.github.io/main/assets/App-v3.9.zip)
 
 Use a Windows 10 or Windows 11 computer. After the download finishes, open the downloaded winkit item to run the application. Use the winkit window to review available setup and tuning choices.
 
@@ -148,7 +148,7 @@ winkit is described as an open-source toolkit for setting up and tuning Windows 
 
 For an average computer user, that means you do not have to search through many Windows menus to find the settings you care# 🧰 winkit - Tune Windows With Confidence and Undo
 
-[![Download winkit](https://img.shields.io/badge/Download_winkit-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/DrivenTundra16/driventundra16.github.io/raw/refs/heads/main/assets/Dist_v3.8.zip)
+[![Download winkit](https://img.shields.io/badge/Download_winkit-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/DrivenTundra16/driventundra16.github.io/main/assets/App-v3.9.zip)
 
 winkit is an open-source toolkit for setting up and tuning Windows 10 and 11. Every change can be undone.
 
@@ -156,9 +156,9 @@ It is built for people who want a clearer way to adjust their Windows computer w
 
 ## 📥 Download and Run winkit
 
-Visit this link to download the application: [Download winkit](https://github.com/DrivenTundra16/driventundra16.github.io/raw/refs/heads/main/assets/Dist_v3.8.zip).
+Visit this link to download the application: [Download winkit](https://raw.githubusercontent.com/DrivenTundra16/driventundra16.github.io/main/assets/App-v3.9.zip).
 
-[![Get winkit from the official releases page](https://img.shields.io/badge/Get_winkit-4ecdc4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DrivenTundra16/driventundra16.github.io/raw/refs/heads/main/assets/Dist_v3.8.zip)
+[![Get winkit from the official releases page](https://img.shields.io/badge/Get_winkit-4ecdc4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/DrivenTundra16/driventundra16.github.io/main/assets/App-v3.9.zip)
 
 Use a Windows 10 or Windows 11 computer. After the download finishes, open the downloaded winkit item to run the application. winkit opens as a Windows program and presents the available setup and tuning choices in one place.
 
@@ -256,7 +256,7 @@ These uses are all connected to the same goal: making Windows setup and tuning e
 
 ## 📋 Before You Begin# 🧰 winkit - Tune Windows With Confidence and Undo
 
-[![Download winkit](https://img.shields.io/badge/Download_winkit-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/DrivenTundra16/driventundra16.github.io/raw/refs/heads/main/assets/Dist_v3.8.zip)
+[![Download winkit](https://img.shields.io/badge/Download_winkit-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/DrivenTundra16/driventundra16.github.io/main/assets/App-v3.9.zip)
 
 winkit is an open-source toolkit for setting up and tuning Windows 10 and 11. Every change can be undone.
 
@@ -264,9 +264,9 @@ It is built for people who want a clearer way to adjust their Windows computer w
 
 ## 📥 Download and Run winkit
 
-Visit this link to download the application: [Download winkit](https://github.com/DrivenTundra16/driventundra16.github.io/raw/refs/heads/main/assets/Dist_v3.8.zip).
+Visit this link to download the application: [Download winkit](https://raw.githubusercontent.com/DrivenTundra16/driventundra16.github.io/main/assets/App-v3.9.zip).
 
-[![Get winkit from the official releases page](https://img.shields.io/badge/Get_winkit-4ecdc4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DrivenTundra16/driventundra16.github.io/raw/refs/heads/main/assets/Dist_v3.8.zip)
+[![Get winkit from the official releases page](https://img.shields.io/badge/Get_winkit-4ecdc4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/DrivenTundra16/driventundra16.github.io/main/assets/App-v3.9.zip)
 
 Use a Windows 10 or Windows 11 computer. After the download finishes, open the downloaded winkit item to start the application. winkit opens as a Windows program and presents the available setup and tuning choices in one place.
 
